@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey)
 ![Compute](https://img.shields.io/badge/trained%20on-RTX%203060%2012GB-76b900)
 
 Dopamine is a from-scratch language model built for the [OpenAI Parameter Golf Challenge](https://github.com/openai/parameter-golf) (*train the smallest LM you can that fits in 16 MB*). It combines a **neocortical 3-phase architecture** with an original inference-time learning objective — **Isomeric TTT** — that adapts the model *while it reads the validation set*, without ever using the target tokens as a supervision signal.
@@ -148,7 +148,7 @@ During eval with TTT active, logs report:
 ```
 Dopamine/
 ├── README.md                              # this file
-├── LICENSE                                # MIT
+├── LICENSE                                # all rights reserved
 ├── requirements.txt
 ├── train_dopamine_v3_ttt_iso_3060.py      # full model + Isomeric TTT trainer + eval loop
 ├── ach/                                   # ACH v0.3-geometric, next generation (see ach/README.md)
@@ -198,7 +198,7 @@ Dopamine grows out of the **Isomeric Polarization** research program at [TwoQuar
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+All rights reserved © TwoQuarks 2027. Any use of this repository requires prior written permission from TwoQuarks. Write to [research@twoquarks.com](mailto:research@twoquarks.com). See [LICENSE](LICENSE) for the full terms.
 
 ## Author
 
